@@ -1,0 +1,7 @@
+interface:
+  display_name: "F1 Plan"
+  short_description: "Break approved work into reviewable units"
+  default_prompt: "Use $f1-plan to break approved work into reviewable units."
+
+policy:
+  allow_implicit_invocation: true

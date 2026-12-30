@@ -1,0 +1,7 @@
+interface:
+  display_name: "F1 Review"
+  short_description: "Find actionable defects and regression risks"
+  default_prompt: "Use $f1-review to find actionable defects and regression risks."
+
+policy:
+  allow_implicit_invocation: true

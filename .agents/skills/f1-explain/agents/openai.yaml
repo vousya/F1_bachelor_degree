@@ -1,0 +1,7 @@
+interface:
+  display_name: "F1 Explain"
+  short_description: "Trace code, mathematics and design choices"
+  default_prompt: "Use $f1-explain to trace code, mathematics and design choices."
+
+policy:
+  allow_implicit_invocation: false

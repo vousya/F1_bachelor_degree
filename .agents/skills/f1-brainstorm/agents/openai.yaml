@@ -1,0 +1,7 @@
+interface:
+  display_name: "F1 Brainstorm"
+  short_description: "Explore a design before implementation"
+  default_prompt: "Use $f1-brainstorm to explore a design before implementation."
+
+policy:
+  allow_implicit_invocation: true

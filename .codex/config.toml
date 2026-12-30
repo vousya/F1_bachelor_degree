@@ -1,0 +1,7 @@
+# Run Codex from the repository root. Ask the owner before escalating.
+sandbox_mode = "workspace-write"
+approval_policy = "on-request"
+approvals_reviewer = "user"
+
+# Inherit network policy, model, reasoning effort and Windows sandbox backend.
+# Keep machine paths, project trust and credentials out of version control.

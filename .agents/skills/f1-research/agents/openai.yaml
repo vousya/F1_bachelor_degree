@@ -1,0 +1,7 @@
+interface:
+  display_name: "F1 Research"
+  short_description: "Investigate technical and scientific questions"
+  default_prompt: "Use $f1-research to investigate technical and scientific questions."
+
+policy:
+  allow_implicit_invocation: true

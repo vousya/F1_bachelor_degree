@@ -1,0 +1,7 @@
+interface:
+  display_name: "F1 Security Review"
+  short_description: "Assess defensive controls and deployment risks"
+  default_prompt: "Use $f1-security-review to assess defensive controls and deployment risks."
+
+policy:
+  allow_implicit_invocation: false

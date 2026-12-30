@@ -1,0 +1,7 @@
+interface:
+  display_name: "F1 Debug"
+  short_description: "Isolate a failure and verify the root cause"
+  default_prompt: "Use $f1-debug to isolate a failure and verify the root cause."
+
+policy:
+  allow_implicit_invocation: true
