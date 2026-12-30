@@ -6,6 +6,8 @@ The planned application will align position and vehicle telemetry from FastF1, r
 
 ## Project status
 
+Start with the [Windows development setup](docs/development.md) for prerequisites, VS Code and local checks.
+
 See [project state](docs/project-state.md) for what exists today, [playback requirements](docs/requirements/playback.md) for the intended experience and [AI environment design](docs/architecture/ai-environment.md) for the development workflow.
 
 ## Research foundation
