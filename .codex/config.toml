@@ -5,3 +5,9 @@ approvals_reviewer = "user"
 
 # Inherit network policy, model, reasoning effort and Windows sandbox backend.
 # Keep machine paths, project trust and credentials out of version control.
+
+# Optional hosted library documentation. Use public queries only.
+[mcp_servers.context7]
+url = "https://mcp.context7.com/mcp"
+enabled_tools = ["resolve-library-id", "query-docs"]
+required = false
