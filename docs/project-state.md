@@ -6,7 +6,7 @@ Start Codex from the trusted repository root so the [project configuration](../.
 
 All eight [project skills](../.agents/skills/) are available from the repository root. Codex can select brainstorming, planning, debugging, research and review when relevant. For the three explicit-only workflows, invoke `$f1-challenge`, `$f1-explain` or `$f1-security-review` followed by the subject. Their descriptions are hidden from automatic selection.
 
-Branch restrictions still rely on agent compliance. Project hooks, CI, project MCP servers and the bootstrap script are pending.
+The [local safeguards](development.md) require Git hook activation and Codex hook trust per checkout. They help prevent accidental changes while the owner retains control of main. CI, project MCP servers and the bootstrap script are pending.
 
 The FastF1 importer and reconstruction experiments remain in the separate research project. No application code has been migrated. There is no runnable application or application test suite here yet.
 

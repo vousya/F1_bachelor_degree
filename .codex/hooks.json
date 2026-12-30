@@ -1,0 +1,16 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "^(Bash|apply_patch)$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python -I -c \"from pathlib import Path; import runpy; p = Path.cwd(); runpy.run_path(str(next(d for d in (p, *p.parents) if (d / '.git').exists()) / '.codex/hooks/guard.py'), run_name='__main__')\"",
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  }
+}

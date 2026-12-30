@@ -1,0 +1,6 @@
+#!/bin/sh
+if [ -n "$CODEX_THREAD_ID" ] && [ "$(git symbolic-ref -q HEAD)" = refs/heads/main ]; then
+    echo "Owner only: Codex cannot commit on main." >&2
+    exit 1
+fi
+exec python -E -P .githooks/check.py
