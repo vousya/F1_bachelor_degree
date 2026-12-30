@@ -1,0 +1,27 @@
+# Local credentials and overrides
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.pem
+*.key
+
+# Local telemetry, databases and generated experiment outputs
+/data/raw/
+/data/cache/
+/data/processed/
+/artifacts/
+/.cache/
+/.fastf1/
+/.local/
+
+# Local tools
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+node_modules/
+Thumbs.db
+.DS_Store
